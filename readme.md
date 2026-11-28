@@ -6,7 +6,7 @@ Adds an ability to turn invaders into a friendly faction. Useful for those who e
 Download mod archive from "releases" section. Extract "a3ue_liberators" folder from the archive.  
 In Arma 3 Launcher: Mods -> Local Mod -> Choose the extracted folder -> Load the installed mod.
 ### Steam
-...
+[...](https://steamcommunity.com/sharedfiles/filedetails/?id=3842647031)
 
 ## Usage
 Extender parameters -> REB and INV vs GOV mode = On
